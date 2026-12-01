@@ -23,3 +23,33 @@ validation_record:
       reviewer: "fresh-context dispatch (general subagent, ses_dd041d1cdffedxaUMvjratohP5)"
       verdict: PASS
       notes: "zero findings; every anchor independently verified"
+
+  plan:
+    - round: 1
+      date: "2026-11-30"
+      reviewer: "fresh-context dispatch (general subagent, ses_dd0393694ffeGYF0yekRs2S2OG)"
+      verdict: FAIL
+      findings:
+        - class: "DC-9/feasibility: gh repo edit --rename does not exist; DC-5: the verification summary misattributed the standing suites"
+          classification: finding
+          remediation: "rename command corrected to gh repo rename up-peeplum -y; the summary names the actual #4/#5 test files"
+    - round: 2
+      date: "2026-11-30"
+      reviewer: "fresh-context dispatch (general subagent, ses_dd0329d8affer4W6y66fJ7jVOb)"
+      verdict: FAIL
+      findings:
+        - class: "surface coverage: four old-form carriers unowned (derivations data + .gitignore); incomplete derivation: the byte-equality test needs the data regeneration step; §4 missing the Item 1→2 reason"
+          classification: finding
+          remediation: "Item 2 covers the four carriers; Item 1's GREEN owns the map/manifest regeneration; §4 states the Item 1→2 dependency reason"
+    - round: 3
+      date: "2026-11-30"
+      reviewer: "fresh-context dispatch (general subagent, ses_dd02b4956ffeFaudqxoKDiCTyW)"
+      verdict: FAIL
+      findings:
+        - class: "broken ordering: the map/manifest regeneration sat in Item 2, temporally coupled to Item 1's header rename"
+          classification: finding
+          remediation: "the regeneration moved into Item 1's GREEN (atomic with the header change); Item 2 retains only the non-generated carriers"
+    - round: 4
+      date: "2026-11-30"
+      reviewer: "fresh-context dispatch (general subagent), pending"
+      verdict: pending
