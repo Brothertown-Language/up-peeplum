@@ -33,7 +33,7 @@ Repository `Brothertown-Language/up-beeblum` (to become `up-peeplum`); branch `f
 
 ## 4. Dependency order
 
-Item 1 → Item 2: Item 2's tree-wide grep-zero instrument presupposes Item 1's package rename (the old form survives in src/test until Item 1 lands). Item 2 → Item 3: the tree lands before the proof, and the renames execute last so the PR carries the renamed tree and the store sync follows the final directory. No cycles.
+Item 1 → Item 2: daisy-chain precondition — each item's commit is the next item's RED precondition, and Item 2's name-surface edits complete the composed SC-2 zero (Item 1's instrument covers src/test/pyproject/uv.lock, Item 2's covers the name surfaces; neither alone reaches the union state). Item 2 → Item 3: the tree lands before the proof, and the renames execute last so the PR carries the renamed tree and the store sync follows the final directory. No cycles.
 
 ## 5. Traceability
 
