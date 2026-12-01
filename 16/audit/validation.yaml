@@ -52,5 +52,10 @@ validation_record:
     - round: 4
       date: "2026-11-30"
       reviewer: "fresh-context dispatch (general subagent) — backgrounded (ses_dd026dc2fffeHp1uiC7nNqXQb1), judging the pre-amendment draft"
-      verdict: pending (dispatch in flight)
-      supersession_note: "a developer challenge (2026-11-30: byte-equality test in violation of the deck?) revised the plan and spec mid-flight: the data-regeneration coupling is removed, data-content provenance markers are out of the rename's sweep (R-3 narrowed, SC-2 instrument carries the exclusion), and the byte-test's own value question routes to ticket #5. This round's dispatch judges the superseded draft; the amended artifacts re-dispatch as round 5."
+      verdict: FAIL
+      notes: "dispatched against the pre-amendment draft; its trace exposed that the amendment's claim 'nothing the byte-test pins changes' was false while Item 1's src-grep forced MAP_HEADER to change"
+      supersession_note: "a developer challenge (2026-11-30: byte-equality test in violation of the deck?) revised the plan and spec mid-flight: the data-regeneration coupling is removed, data-content provenance markers are out of the rename's sweep (R-3 narrowed, SC-2 instrument carries the exclusion), and the byte-test's own value question routes to ticket #5"
+      findings:
+        - class: "internal inconsistency / incomplete derivation: the amendment left Item 1's src-grep forcing MAP_HEADER while removing the regeneration step"
+          classification: finding
+          remediation: "resolved by the consistent shape: MAP_HEADER is itself a provenance marker and stays (item-1's grep carries the marker exclusion); the generator-path constant is current-state and updates; the byte-test passes untouched; its value question routes to ticket #5"

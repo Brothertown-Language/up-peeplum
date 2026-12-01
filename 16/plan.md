@@ -15,7 +15,7 @@ Repository `Brothertown-Language/up-beeblum` (to become `up-peeplum`); branch `f
 - **RED:** the tree carries the old package name (grep hits in src/test/pyproject; suite green — nothing it pins changes).
 - **GREEN:** `git mv src/up_beeblum src/up_peeblum` + the name/imports/docstring updates + `uv sync`.
 - **Tier marks:** no authored tests; instrument class = fact check + the suite run.
-- **Instrument:** `uv run pytest test/ -q` green (the byte-equality test passes unchanged — the generator's output is untouched); grep old-form hits zero in src/test/pyproject/uv.lock.
+- **Instrument:** `uv run pytest test/ -q` green (the byte-equality test passes unchanged — the generator's output is untouched); grep old-form zero in src/test/pyproject/uv.lock **excluding the provenance markers** (MAP_HEADER's stamp, the module docstrings' ticket references), which are confirmed still present.
 
 **Item 2 — Reference surface + derivation record (SC-2, SC-4)**
 - **Deliverable:** README (title, intro title form, Status line, §Provenance record replaced), AGENTS.md (title + qualifier example), ROADMAP.md (title + `#1`/`#3` qualified refs), fixture README header — all to the new name; README's derivation note replaced by the checked 2026-11-30 record (chain + anchors + flagged state).
