@@ -1,12 +1,12 @@
 <!-- SPDX-FileCopyrightText: 2026 Michael Conrad -->
 
-# ROADMAP — up-beeblum's follow-up work
+# ROADMAP — up-peeplum's follow-up work
 
-The quad-text polyglot edition of the Eliot Indian Bible (up-beeblum#3's README
+The quad-text polyglot edition of the Eliot Indian Bible (up-peeplum#3's README
 states identity and architecture; this file owns only sequencing). Each item
 below names its successor spec's scope; status lives in the issue tracker,
 never here. Items are sequenced as the design record orders them
-(2026-11-23; quoted in up-beeblum#1) — coverage-driven,
+(2026-11-23; quoted in up-peeplum#1) — coverage-driven,
 both editions, build what the corpus contract supports.
 
 1. **Text-copy regeneration tooling** — the corpus-contract ingestion that
@@ -15,7 +15,7 @@ both editions, build what the corpus contract supports.
    exports contract surfaces, per `algonquian-library`'s AGENTS.md), per-book
    column TSVs under `data/editions/<edition>/<BOOK>/<column>.tsv`, and the
    per-copy build manifests under `data/manifests/` recording (corpus SHA,
-   derivation-data version). Anchor: up-beeblum#1 spec (architecture), corpus
+   derivation-data version). Anchor: up-peeplum#1 spec (architecture), corpus
    AGENTS.md exports contract.
 
 2. **Derivation data: component/allomorph inventory + per-form map** — the
@@ -60,7 +60,7 @@ both editions, build what the corpus contract supports.
 
 7. **Provenance/apparatus rendering** — per-flag mark vocabulary in the
    delivered surfaces and the derivation provenance table (per-form IPA,
-   verdict class, confidence) exposed for audit. Anchor: up-beeblum#1 spec
+   verdict class, confidence) exposed for audit. Anchor: up-peeplum#1 spec
    (design consequence: provenance rides into the edition).
 
 8. **Editions coverage manifest** — the coverage-driven build enumerating
@@ -70,6 +70,6 @@ both editions, build what the corpus contract supports.
 
 9. **Ignore-policy hardening** — extend `.gitignore` with Python run debris
    (`__pycache__/`, `*.pyc`) as its own small spec + PR; the current exact
-   set (up-beeblum#1 R-5) stays enumerated until then.
+   set (up-peeplum#1 R-5) stays enumerated until then.
 
 <!-- Co-authored with AI: OpenCode (huggingface/zai-org/GLM-5.3-Flash) -->

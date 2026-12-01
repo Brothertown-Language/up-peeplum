@@ -10,7 +10,7 @@ from __future__ import annotations
 
 import pytest
 
-from up_beeblum.conditioning import InflectionClass, inflect
+from up_peeblum.conditioning import InflectionClass, inflect
 
 # Fermino pp. 14-24 noun possession paradigms (attested rows, verbatim).
 ATTESTED_NOUN_PARADIGMS: dict[str, tuple[InflectionClass, dict[str, str]]] = {

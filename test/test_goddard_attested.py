@@ -11,7 +11,7 @@ the pair exactly.
 
 from __future__ import annotations
 
-from up_beeblum.conditioning import InflectionClass, inflect, third_person_forms
+from up_peeblum.conditioning import InflectionClass, inflect, third_person_forms
 
 
 # g63.36-37 (§15): uhquan 'hook' < PA *wečkwa·ni — stem /hC/-cluster realisation.

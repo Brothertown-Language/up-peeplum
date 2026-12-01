@@ -1,6 +1,6 @@
 <!-- SPDX-FileCopyrightText: 2026 Michael Conrad -->
 
-# AGENTS.md — up-beeblum
+# AGENTS.md — up-peeplum
 
 Operating rules for agents working in this repository. The architecture facts
 are stated once — in `README.md` (identity, architecture, provenance) and
@@ -31,7 +31,7 @@ build never runs against the submodule trees — they are reference-only.
   are human-only** — the agent never merges and never submits an approving
   review.
 - **Issue store** — `.opencode/tools/local-issues` with qualified
-  `up-beeblum#N` references; the store commits its own state.
+  `up-peeplum#N` references; the store commits its own state.
 - **Temp files** — throwaway scripts/output go only in `tmp/` (gitignored);
   clean up after the task. `private/` holds rights-restricted material
   only, stays excluded, and its tracked README/AGENTS pair is the manifest

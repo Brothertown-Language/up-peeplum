@@ -79,7 +79,7 @@ def emit(corpus_root: Path = DEFAULT_CORPUS_ROOT, map_path: Path = MAP_PATH,
         "corpus_sha": _corpus_sha(corpus_root),
         "rows": text.count("\n") - MAP_HEADER.count("\n") - 1,  # data rows (colheader excluded)
         "provenance_classes": {"flagged": "seed state; rule-derived/human-verdict resolve per-row with a marker"},
-        "generator": "src/up_beeblum/derivation_map.py",
+        "generator": "src/up_peeblum/derivation_map.py",
     }
     manifest_path.write_text(json.dumps(manifest, indent=2) + "\n", "utf-8")
     return 0

@@ -3,7 +3,7 @@
 import subprocess
 from pathlib import Path
 
-from up_beeblum.regenerate import main
+from up_peeblum.regenerate import main
 
 FIXTURE_ROOT = Path(__file__).parent / "fixtures" / "corpus"
 
