@@ -199,7 +199,7 @@ def _field(row: list[str], position: int) -> str:
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(prog="up_beeblum.regenerate", description=__doc__)
+    parser = argparse.ArgumentParser(prog="up_peeblum.regenerate", description=__doc__)
     parser.add_argument("--corpus", type=Path, required=True)
     parser.add_argument("--editions-out", type=Path, required=True)
     parser.add_argument("--manifests-out", type=Path, required=True)

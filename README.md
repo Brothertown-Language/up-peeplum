@@ -1,9 +1,9 @@
 <!-- SPDX-FileCopyrightText: 2026 Michael Conrad -->
 
-# up-beeblum
+# up-peeplum
 
-**up-beeblum** is the quad-text polyglot edition of the Eliot Indian Bible —
-*Mamusse Wunneetupanatamwe Up-Beeblum God* — for the Brothertown Language
+**up-peeplum** is the quad-text polyglot edition of the Eliot Indian Bible —
+*Mamusse Wunneetupanatamwe Up-Peeplum God* — for the Brothertown Language
 project. It presents, per verse, four parallel texts across both printed
 editions:
 
@@ -50,13 +50,24 @@ Jessie Little Doe Fermino's 2000 *Introduction to Wampanoag Grammar* (the
 WLRP co-founding grammar; prefix-allomorphy authority) and Nitana Hicks's
 2006 *A List of Initials and Finals in Wôpanâak* — tracked at the
 snea-phonetics research tree (`docs/research/reference-pdfs/`) and cited
-here by reference. The repository name is the modern-orthography rendering
-of the Bible's title word (rule-derived 2026-11-23; reconciled if WLRP
-publishes an official form of the title).
+here by reference. The repository name renders the Bible's title word `Up-Biblum` in WLRP
+orthography by the checked 2026-11-30 derivation: the labial stop is one
+lenis phoneme (`p | /p/ ~ /b/`, per the era-orthography record's consonant
+table and the writing-systems row `-baug` → `-pâq`) so both b's render
+`p`; the stressed root `i` is the long-i row's /iː/ → `ee` (the revival's
+own `Mâseepee` precedent carries English-sourced vowels the same way);
+the unstressed schwas render `u` (`apun` = /apən/); and the possessive
+`up-` follows the prefix rules (Fermino 2000 pp. 16/20, corroborated
+in-tree) — /ˈpiːpləm/ → **up-peeplum**, every phone WLRP-native. Flagged
+best-effort: no source attests this loan's pronunciation directly (WLRP
+quotes the title only in colonial spelling; the writing-systems table's
+own handling keeps the loan whole as `Bible`), so the reading is the
+era rules' output, not a settled fact — reconcile if WLRP publishes an
+official form of the title.
 
 ## Status
 
-Scaffold (PR: up-beeblum#1). What lands next: ROADMAP.md items 1–9 — file
+Scaffold (PR: up-peeplum#1). What lands next: ROADMAP.md items 1–9 — file
 the follow-up specs from the roadmap. Operating rules for agents:
 `AGENTS.md`.
 

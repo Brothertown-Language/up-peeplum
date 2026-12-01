@@ -11,7 +11,7 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from up_beeblum.derivation_map import MAP_HEADER, build_map
+from up_peeblum.derivation_map import MAP_HEADER, build_map
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 CORPUS_ROOT = REPO_ROOT / "corpus"
