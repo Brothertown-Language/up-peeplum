@@ -12,17 +12,17 @@ Repository `Brothertown-Language/up-beeblum` (to become `up-peeplum`); branch `f
 
 **Item 1 — Package rename (SC-1, SC-2)**
 - **Deliverable:** `src/up_beeblum/` → `src/up_peeblum/`; imports in the five test files; docstrings, the generator-path constant, and the argparser prog name updated; `pyproject.toml` comment + `[project] name = "up-peeplum"`; `uv.lock` regenerated.
-- **RED:** the tree carries the old package name (grep hits in src/test/pyproject).
+- **RED:** the tree carries the old package name (grep hits in src/test/pyproject; suite green — nothing it pins changes).
 - **GREEN:** `git mv src/up_beeblum src/up_peeblum` + the name/imports/docstring updates + `uv sync`.
 - **Tier marks:** no authored tests; instrument class = fact check + the suite run.
-- **Instrument:** `uv run pytest test/ -q` green; grep old-form hits zero in src/test/pyproject/uv.lock.
+- **Instrument:** `uv run pytest test/ -q` green (the byte-equality test passes unchanged — the generator's output is untouched); grep old-form hits zero in src/test/pyproject/uv.lock.
 
 **Item 2 — Reference surface + derivation record (SC-2, SC-4)**
 - **Deliverable:** README (title, intro title form, Status line, §Provenance record replaced), AGENTS.md (title + qualifier example), ROADMAP.md (title + `#1`/`#3` qualified refs), fixture README header — all to the new name; README's derivation note replaced by the checked 2026-11-30 record (chain + anchors + flagged state).
 - **RED:** old-name references stand; the note carries the superseded 2026-11-23 derivation.
-- **GREEN:** edit in place per R-3/R-4 — the non-generated carriers only: README, AGENTS.md, ROADMAP.md, fixture README header, `data/derivations/components.tsv` header comment, and `.gitignore`'s comment line.
+- **GREEN:** edit in place per R-3/R-4 — the name surfaces only: README, AGENTS.md, ROADMAP.md, fixture README header, and `.gitignore`'s comment line.
 - **Tier marks:** no authored tests; instrument class = fact check.
-- **Instrument:** tree-wide old-form grep → zero; read README §Provenance for chain/anchors/flag.
+- **Instrument:** old-form grep over the name surfaces → zero (data provenance markers confirmed still present); read README §Provenance for chain/anchors/flag.
 
 **Item 3 — Fresh-clone proof + renames (SC-1, SC-3, SC-5)**
 - **Deliverable:** the executed fresh-clone run on the renamed tree; then `gh repo rename up-peeplum -y`; the local checkout dir renamed; session re-rooted; store synced under the new qualifier.

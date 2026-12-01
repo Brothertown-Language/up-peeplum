@@ -30,7 +30,7 @@
 
 - **R-1:** The GitHub repository SHALL be renamed to `up-peeplum` (org unchanged; old URLs redirect).
 - **R-2:** The Python package SHALL be renamed `src/up_beeblum` → `src/up_peeblum`; `pyproject.toml`'s project name SHALL become `up-peeplum`; every import, docstring reference, prog name, generator-path constant, and test import SHALL follow; `uv.lock` SHALL be regenerated; the suite SHALL run green on the renamed tree.
-- **R-3:** Every tracked reference SHALL update — README (title, intro title form, Status line), AGENTS.md (title + store-qualifier example), ROADMAP.md (title + `up-beeblum#1`/`#3` qualified refs), the fixture README header, pyproject's comment line — with zero occurrences of the old forms left in the tracked tree.
+- **R-3:** Every tracked NAME occurrence SHALL update — README (title, intro title form, Status line), AGENTS.md (title + store-qualifier example), ROADMAP.md (title + `up-beeblum#1`/`#3` qualified refs), the fixture README header, pyproject's comment line, and `.gitignore`'s comment line — with zero old-form NAME occurrences left on those surfaces. **Data-content provenance markers are not name occurrences:** the produce-by references inside `data/derivations/*` (form-map.tsv, components.tsv) are historical filing-time records (like merged PR bodies) and are not renamed; GitHub redirects cover them.
 - **R-4:** README's derivation note SHALL be replaced by the checked 2026-11-30 record: the phone chain (up- /əp/; B-i-b-l-u-m → p·iː·p·l·ə·m), its anchors (the card's `p | /p/ ~ /b/` row; the era vowel table's long-i row; the *Mâseepee* precedent; the `-baug`→`-pâq` writing-systems row; Fermino's prefix rules), and the flagged state (no direct attestation of the loan's pronunciation; the reading is the rules' best-effort).
 - **R-5:** The local checkout directory SHALL be renamed to `up-peeplum` and the session/store state SHALL update to the new root (the store syncs under the new qualifier; session-init re-run).
 
@@ -39,7 +39,7 @@
 | ID | Criterion | Class | Instrument |
 |------|-----------|-------|------------|
 | SC-1 | The renamed tree builds green from a fresh clone | behavioral | clone to temp; `uv sync && uv run pytest test/` exit 0; import `up_peeblum` succeeds |
-| SC-2 | Zero old-name occurrences in the tracked tree | structural | `grep -rIn "up-beeblum\|up_beeblum\|Up-Beeblum"` over tracked files (README/AGENTS/ROADMAP/pyproject/src/test/fixtures) → zero hits |
+| SC-2 | Zero old-name occurrences on the tracked name surfaces; data-content provenance markers excluded | structural | `grep -rIn "up-beeblum\|up_beeblum\|Up-Beeblum"` over README/AGENTS/ROADMAP/pyproject/src/test/fixtures/.gitignore → zero hits; the data/derivations provenance markers are confirmed still present (they stay) |
 | SC-3 | The GitHub repo carries the new name | structural | `gh repo view` name field = `up-peeplum` |
 | SC-4 | README's derivation record carries the checked chain + anchors + flag | structural | read README §Provenance; assert chain, anchors, flagged state present |
 | SC-5 | The local root is renamed and the store syncs | structural | path-existence of the renamed dir; `local-issues sync` exits clean under the new qualifier |
@@ -85,7 +85,8 @@ Each instrument costs a grep/read/run at cycle time (seconds to minutes); skippi
 
 - **GitHub rename redirects** — Condition: the old repo URL is referenced in merged PR/issue bodies. Expected behavior: GH redirects old→new; records stay as filed. Resolution: no record rewrites; SC-3 checks the live name.
 - **The qualifier follows the directory** — Condition: the local-issues qualifier derives from the checkout directory name. Expected behavior: after the dir rename, mutations use `up-peeplum#N`; the store's github_url fields carry redirected URLs. Resolution: SC-5's sync proves it.
-- **Fixture mirror content** — Condition: the fixture corpus-slice README header carries a ticket reference (up-beeblum#4). Expected behavior: updated in place to up-peeblum#4 (the fixture is this repo's tracked file). Resolution: covered by R-3/SC-2.
+- **Fixture mirror content** — Condition: the fixture corpus-slice README header carries a ticket reference (up-beeblum#4). Expected behavior: updated in place to up-peeplum#4 (the fixture is this repo's tracked file). Resolution: covered by R-3/SC-2.
+- **Provenance markers vs the name sweep** — Condition: data-content headers carry "up-beeblum#5" as produce-by records. Expected behavior: they stay as filed (historical records); the name sweep excludes them, so the byte-equality test (#5's suite) is exercised by no rename change and every R-1..R-5 surface completes without data regeneration. Resolution: R-3's narrowed scope + SC-2's exclusion instrument; the test's own value question routes to its owning ticket (#5), not this rename.
 
 ## 10. Completion gate
 

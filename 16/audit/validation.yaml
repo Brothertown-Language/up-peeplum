@@ -51,5 +51,6 @@ validation_record:
           remediation: "the regeneration moved into Item 1's GREEN (atomic with the header change); Item 2 retains only the non-generated carriers"
     - round: 4
       date: "2026-11-30"
-      reviewer: "fresh-context dispatch (general subagent), pending"
-      verdict: pending
+      reviewer: "fresh-context dispatch (general subagent) — backgrounded (ses_dd026dc2fffeHp1uiC7nNqXQb1), judging the pre-amendment draft"
+      verdict: pending (dispatch in flight)
+      supersession_note: "a developer challenge (2026-11-30: byte-equality test in violation of the deck?) revised the plan and spec mid-flight: the data-regeneration coupling is removed, data-content provenance markers are out of the rename's sweep (R-3 narrowed, SC-2 instrument carries the exclusion), and the byte-test's own value question routes to ticket #5. This round's dispatch judges the superseded draft; the amended artifacts re-dispatch as round 5."
