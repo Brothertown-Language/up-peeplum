@@ -74,7 +74,7 @@ Every SC traces to a requirement (SC-1→R-2, SC-2→R-2/R-3, SC-3→R-1, SC-4�
 | snea-phonetics source-#1 card | research card | docs/research/wampanoag-trumbull-1903.md (vowel table lines 99–110; p-row line 131; Brinton §580) | grep, 2026-11-30 |
 | Writing-systems table + loan evidence | reference | /tmp/opencode/mws.txt capture + the live wlrp.org/kun8seeh.com fetches | fetched + grepped, 2026-11-30 |
 | Trunk state | repository | Brothertown-Language/up-beeblum @ 97c0438 | read, 2026-11-30 |
-| Fermino 2000 (Baird) — prefix rules (wu- → u- before m/p/k/w-initial stems; *umahkus*, *up8numun*; possessive up-/əp/ precedents) | reference PDF | snea-phonetics docs/research/reference-pdfs/ (feature/thesis-reference-pdfs) | extracted + verified in the Hicks/Fermino session (2026-11-24, pp. 16, 20, 43–58); the spec's KDD cites these pages |
+| Fermino 2000 (Baird) — prefix rules (wu- → u- before m/p/k/w-initial stems; *umahkus*, *up8numun*; possessive up-/əp/ precedents) | reference PDF | snea-phonetics docs/research/reference-pdfs/ (feature/thesis-reference-pdfs) | extracted + verified in the Hicks/Fermino session, 2026-11-24 (pp. 16, 20, 43–58); R-4 and the KDD ground the prefix step in these rules |
 | bl-inflectional-standard.yaml:11069 — the *wə- prefix's labial rule, reading_basis goddard-1981 | analysis data | snea-phonetics docs/research/data/bl-inflectional-standard.yaml | read, 2026-11-30 (the in-tree corroboration of the same rule) |
 
 ## 8. Cost Frame
