@@ -1,0 +1,8 @@
+title: '[FIX] #5 derivation-map tests read the corpus submodule directly — fresh-clone
+  self-containment regression'
+status: open
+labels:
+- needs-approval
+body: ''
+created_at: '2026-12-01T04:51:51+00:00'
+updated_at: '2026-12-01T04:51:51+00:00'
