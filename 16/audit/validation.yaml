@@ -1,0 +1,16 @@
+validation_record:
+  artifact: spec
+  entries:
+    - round: 1
+      date: "2026-11-30"
+      reviewer: "fresh-context dispatch (general subagent, ses_dd04b7dd0ffe0xySGxGRmDW0cc)"
+      verdict: FAIL
+      repo_containment: "both prongs clean"
+      findings:
+        - class: "DC-9 §7 missing rows + cross-reference sufficiency: the prefix-rule anchor (Fermino pp. 16/20) unrowed; the in-tree Goddard-basis corroboration unrowed"
+          classification: finding
+          remediation: "§7 rows added (Fermino reference PDF + the bl-inflectional-standard corroboration row); KDD/R-4 wording now cites pp. 16/20 with the corroboration"
+    - round: 2
+      date: "2026-11-30"
+      reviewer: "fresh-context dispatch (general subagent), pending"
+      verdict: pending
